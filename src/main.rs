@@ -1,3 +1,3 @@
 fn main() {
-    println!("alani-init starter: see docs/repositories/alani-init.md");
+    println!("alani-init MVK skeleton: boot-profile, service, restart, and supervisor APIs are available through the library crate");
 }
